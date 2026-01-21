@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SLM_View/SLM_View.vcxproj" Id="8ca63258-4f70-47a6-90ad-f350d8d57b16" />
+</Solution>
